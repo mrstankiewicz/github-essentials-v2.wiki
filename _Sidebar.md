@@ -1,3 +1,4 @@
 ### Spis tresci
-- [[Uruchomienie githuba]]
+- [[Podstawowe informacje]]
+  - [[Podstawowe informacje#Uruchomienie githuba]]
 - [link to repository](https://github.com/axilleas/githun-essentials)
